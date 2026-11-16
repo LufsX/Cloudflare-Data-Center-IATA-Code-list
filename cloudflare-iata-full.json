@@ -944,7 +944,7 @@
     "region": "Europe"
   },
   "FIH": {
-    "place": "Kinshasa, DR Congo",
+    "place": "Kinshasa, Congo - Kinshasa",
     "place_zh": "刚果民主共和国金沙萨",
     "lat": -4.38575,
     "lng": 15.4446,
@@ -1778,8 +1778,8 @@
   "MEX": {
     "place": "Mexico City, Mexico",
     "place_zh": "墨西哥墨西哥城",
-    "lat": 19.435822,
-    "lng": -99.07033,
+    "lat": 19.4363,
+    "lng": -99.072098,
     "cca2": "MX",
     "region": "North America"
   },
@@ -2766,6 +2766,14 @@
     "lng": 16.885799,
     "cca2": "PL",
     "region": "Europe"
+  },
+  "WUH": {
+    "place": "Wuhan, China",
+    "place_zh": "中国武汉",
+    "lat": 30.774798,
+    "lng": 114.213723,
+    "cca2": "CN",
+    "region": "Asia Pacific"
   },
   "XAP": {
     "place": "Chapeco, Brazil",
