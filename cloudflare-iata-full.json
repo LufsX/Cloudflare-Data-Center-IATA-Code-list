@@ -2543,6 +2543,14 @@
     "cca2": "CN",
     "region": "Asia Pacific"
   },
+  "TEZ": {
+    "place": "Nagaon, India",
+    "place_zh": "印度纳加奥恩",
+    "lat": 26.709101,
+    "lng": 92.784698,
+    "cca2": "IN",
+    "region": "Asia Pacific"
+  },
   "TGU": {
     "place": "Tegucigalpa, Honduras",
     "place_zh": "洪都拉斯特古西加尔巴",
