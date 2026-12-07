@@ -1879,6 +1879,14 @@
     "cca2": "BY",
     "region": "Europe"
   },
+  "MTY": {
+    "place": "Monterrey, Mexico",
+    "place_zh": "墨西哥蒙特雷",
+    "lat": 25.7785,
+    "lng": -100.107002,
+    "cca2": "MX",
+    "region": "North America"
+  },
   "MUC": {
     "place": "Munich, Germany",
     "place_zh": "德国慕尼黑",
