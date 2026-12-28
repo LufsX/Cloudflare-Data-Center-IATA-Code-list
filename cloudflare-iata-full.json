@@ -759,6 +759,14 @@
     "cca2": "TZ",
     "region": "Africa"
   },
+  "DED": {
+    "place": "Dehradun, India",
+    "place_zh": "印度德拉敦",
+    "lat": 30.189699,
+    "lng": 78.180298,
+    "cca2": "IN",
+    "region": "Asia Pacific"
+  },
   "DEL": {
     "place": "New Delhi, India",
     "place_zh": "印度新德里",
